@@ -2103,3 +2103,11 @@ Click on a table entry below to be taken to more information about it's Design S
 | Web Components | 🟡 | Component guidance documented; no public component code |
 | 508 Compliant | 🟡 | Components are explicitly presented as accessible, with UX and accessibility guidelines throughout; no specific WCAG level stated |
 | Storybook / Figma | 🔴 | None found |
+
+## About this list
+
+Government design systems are scattered across hundreds of sites, in dozens of languages, with no canonical index. Knowing whether a system is official, maintained, open source, or actually accessible usually means redoing the same research every time. This list does that verification once, in public: every entry is checked against primary sources — the system's own documentation, its repository, its accessibility statement — and labelled honestly where the evidence is thin.
+
+It is maintained by [Cory Trimm](https://corytrimm.com), a principal engineering manager and technologist at Nava PBC who has spent fifteen years building government digital services (previously the U.S. Digital Service, supporting VA). He writes about civic technology and AI at [corytrimm.com](https://corytrimm.com).
+
+Corrections and additions are welcome — several entries already exist because the people who built those systems showed up to fix the record. [Suggest a design system](https://github.com/ctrimm/Government-Design-Systems-List/issues/new?template=add-design-system.yml).
